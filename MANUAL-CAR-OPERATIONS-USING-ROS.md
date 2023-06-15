@@ -71,3 +71,15 @@ if __name__ == '__main__':
 
     rospy.spin()
 ```
+
+# Step 5 : Build your ROS workspace 
+
+Using the catkin_make command in the root of your workspace. Then, source the workspace and run the package:
+
+**cd ~/catkin_ws
+catkin_make
+source devel/setup.bash
+roslaunch rc_car_control rc_car_control.launch**
+
+
+# NOTE: Autonomous driving .py materials will be updated soon! Stay tuned...
