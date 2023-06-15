@@ -17,7 +17,6 @@ Inside the package, create a Python script that will receive keyboard commands a
 
 # Step 4 : Sample Code 
 
-```python
 #!/usr/bin/env python
 
 import rospy
